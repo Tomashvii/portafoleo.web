@@ -71,7 +71,7 @@ window.PROJECTS = [
     name: "Styles",
     kind: "App móvil · Proyecto de grado",
     year: "2026",
-    live: null,
+    live: "https://stylesp.netlify.app/",
     color: "blue",
     art: "phone",
     desc: "Aplicación móvil que conecta marcas de ropa emergentes de Bogotá con personas que buscan inspiración en moda. Lidero el producto de punta a punta: requisitos, arquitectura, frontend y documentación.",

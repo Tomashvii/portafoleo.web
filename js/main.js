@@ -103,6 +103,7 @@
     toggle.setAttribute("aria-expanded", open);
     toggle.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
     menu.classList.toggle("is-open", open);
+    nav.classList.toggle("menu-open", open);
     menu.setAttribute("aria-hidden", !open);
     document.body.style.overflow = open ? "hidden" : "";
   };
@@ -121,9 +122,11 @@
   }, { threshold: 0.15, rootMargin: "0px 0px -8% 0px" });
   $$("[data-reveal], .split, [data-count]").forEach((el) => io.observe(el));
 
+  // la barra de navegación toma los colores de la sección que tiene debajo
+  const nav = $(".nav");
   const themeIO = new IntersectionObserver((entries) => {
-    entries.forEach((e) => { if (e.isIntersecting) document.body.dataset.theme = e.target.dataset.theme; });
-  }, { rootMargin: "-50% 0px -50% 0px" });
+    entries.forEach((e) => { if (e.isIntersecting) nav.dataset.theme = e.target.dataset.theme; });
+  }, { rootMargin: "0px 0px -96% 0px" });
   $$("main > section[data-theme]").forEach((s) => themeIO.observe(s));
 
   function countUp(el) {
