@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tomás Ortiz Pinilla | Desarrollo web, apps y agentes de IA</title>
+  <meta name="description" content="Desarrollador freelance en Bogotá. Sitios web, tiendas online, apps móviles, automatización de procesos y agentes de IA para negocios.">
+  <meta name="theme-color" content="#0b0b0f">
+  <meta property="og:title" content="Tomás Ortiz Pinilla | Desarrollo web, apps y agentes de IA">
+  <meta property="og:description" content="Sitios web, tiendas online, apps móviles, automatización y agentes de IA para negocios.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0f'/%3E%3Ccircle cx='24' cy='32' r='14' fill='%23ff5a1f'/%3E%3Crect x='34' y='18' width='16' height='28' fill='%23ff4fa3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-theme="dark">
+
+  <!-- Capa de grano y cursor -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+  <div class="scroll-meter" aria-hidden="true"><span></span></div>
+
+  <!-- Navegación -->
+  <header class="nav" data-theme="dark">
+    <a href="#inicio" class="nav__logo" aria-label="Inicio">
+      <span class="logo-dot"></span><span class="logo-bar"></span>
+      <span class="nav__logo-text">Tomás Ortiz</span>
+    </a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#propuesta" data-scramble>Propuesta</a>
+      <a href="#proyectos" data-scramble>Proyectos</a>
+      <a href="#agentes" data-scramble>Agentes IA</a>
+      <a href="#trayectoria" data-scramble>Trayectoria</a>
+      <a href="#contacto" class="nav__cta" data-scramble>Hablemos</a>
+    </nav>
+    <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="menu" aria-hidden="true">
+    <a href="#propuesta">Propuesta</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#agentes">Agentes IA</a>
+    <a href="#trayectoria">Trayectoria</a>
+    <a href="#contacto">Hablemos</a>
+  </div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" data-theme="dark">
+      <div class="hero__shapes" aria-hidden="true">
+        <span class="shape shape--sun"></span>
+        <span class="shape shape--slab"></span>
+        <span class="shape shape--ring"></span>
+        <span class="shape shape--tri"></span>
+      </div>
+
+      <div class="hero__inner">
+        <p class="eyebrow hero__eyebrow"><span class="pulse"></span> Freelance desde Bogotá, para cualquier lugar</p>
+
+        <h1 class="hero__title" aria-label="Tomás Ortiz Pinilla">
+          <span class="hero__line" data-drift="-1"><span class="split">Tomás</span></span>
+          <span class="hero__line hero__line--indent" data-drift="1"><span class="split">Ortiz</span><em class="serif">Pinilla</em></span>
+        </h1>
+
+        <div class="hero__bottom">
+          <p class="hero__lead">
+            Diseño y desarrollo <strong>sitios web, tiendas online, apps móviles</strong> y <strong>automatizaciones con IA</strong>
+            para negocios que quieren verse distintos y vender mejor.
+          </p>
+          <div class="hero__actions">
+            <a href="#proyectos" class="btn btn--solid" data-magnetic><span>Ver proyectos</span></a>
+            <a href="#contacto" class="btn btn--ghost" data-magnetic><span>Cotizar proyecto</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collage de fotos personales: reemplaza los archivos en assets/fotos/ -->
+      <div class="hero__collage" aria-label="Fotos de Tomás">
+        <figure class="photo photo--a" data-parallax="0.12">
+          <img src="assets/fotos/foto-1.jpg" alt="Tomás Ortiz, retrato" loading="eager" onerror="this.closest('.photo').classList.add('is-empty')">
+          <figcaption class="photo__ph"><span class="photo__initials">T.O.</span><span class="photo__hint">foto-1.jpg</span></figcaption>
+        </figure>
+        <figure class="photo photo--b" data-parallax="-0.08">
+          <img src="assets/fotos/foto-2.jpg" alt="Tomás Ortiz trabajando" loading="eager" onerror="this.closest('.photo').classList.add('is-empty')">
+          <figcaption class="photo__ph"><span class="photo__initials">02</span><span class="photo__hint">foto-2.jpg</span></figcaption>
+        </figure>
+        <figure class="photo photo--c" data-parallax="0.2">
+          <img src="assets/fotos/foto-3.jpg" alt="Tomás Ortiz, detalle" loading="eager" onerror="this.closest('.photo').classList.add('is-empty')">
+          <figcaption class="photo__ph"><span class="photo__initials">03</span><span class="photo__hint">foto-3.jpg</span></figcaption>
+        </figure>
+
+        <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="circlePath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text><textPath href="#circlePath">Disponible para nuevos proyectos · Disponible para nuevos proyectos ·</textPath></text>
+          <circle cx="100" cy="100" r="22" />
+        </svg>
+      </div>
+
+      <a href="#propuesta" class="hero__scroll" aria-label="Bajar">
+        <span>Scroll</span><i></i>
+      </a>
+    </section>
+
+    <!-- ============ MARQUEE CRUZADO ============ -->
+    <section class="bands" aria-label="Habilidades" data-theme="dark">
+      <div class="band band--orange" data-speed="1">
+        <div class="band__track">
+          <span>JavaScript</span><b>/</b><span>TypeScript</span><b>/</b><span>React</span><b>/</b><span>React Native</span><b>/</b><span>Expo</span><b>/</b><span>Supabase</span><b>/</b><span>PostgreSQL</span><b>/</b><span>HTML5</span><b>/</b><span>CSS3</span><b>/</b><span>APIs REST</span><b>/</b>
+        </div>
+      </div>
+      <div class="band band--pink" data-speed="-1">
+        <div class="band__track">
+          <span>Automatización</span><b>+</b><span>Agentes de IA</span><b>+</b><span>E-commerce</span><b>+</b><span>SEO</span><b>+</b><span>Python</span><b>+</b><span>Power BI</span><b>+</b><span>Google Apps Script</span><b>+</b><span>Figma</span><b>+</b><span>UX</span><b>+</b>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MANIFIESTO ============ -->
+    <section class="manifesto" id="propuesta" data-theme="light">
+      <p class="eyebrow">01 · La propuesta</p>
+      <p class="manifesto__text" data-words>
+        No hago páginas de plantilla. Construyo productos digitales que trabajan por tu negocio:
+        que se ven distintos, cargan rápido, venden por WhatsApp, sincronizan tu inventario
+        y responden a tus clientes mientras duermes. Pienso como desarrollador, como analista
+        de datos y como alguien que ha atendido clientes reales bajo presión.
+      </p>
+      <div class="manifesto__sign">
+        <span class="serif">Tomás Ortiz</span>
+        <span class="mono">Desarrollador frontend · Analista de datos</span>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="services" data-theme="light">
+      <div class="section-head">
+        <p class="eyebrow">02 · Qué puedo hacer por ti</p>
+        <h2 class="h2" data-reveal>Servicios <em class="serif">a la medida</em></h2>
+      </div>
+      <div class="services__grid">
+        <article class="service" data-fill="orange" data-reveal>
+          <span class="service__n mono">S/01</span>
+          <h3>Sitios web y landing pages</h3>
+          <p>Páginas rápidas, optimizadas para SEO y pensadas para convertir visitas en clientes.</p>
+          <span class="service__tag mono">HTML · CSS · JS · SEO</span>
+        </article>
+        <article class="service" data-fill="pink" data-reveal>
+          <span class="service__n mono">S/02</span>
+          <h3>Tiendas online</h3>
+          <p>Catálogos con carrito, promociones y pedidos directos por WhatsApp, sin depender de plataformas caras.</p>
+          <span class="service__tag mono">React · Supabase</span>
+        </article>
+        <article class="service" data-fill="blue" data-reveal>
+          <span class="service__n mono">S/03</span>
+          <h3>Apps móviles</h3>
+          <p>Aplicaciones para Android e iOS desde los requisitos hasta las pruebas con usuarios reales.</p>
+          <span class="service__tag mono">React Native · Expo</span>
+        </article>
+        <article class="service" data-fill="purple" data-reveal>
+          <span class="service__n mono">S/04</span>
+          <h3>Automatización e integraciones</h3>
+          <p>Conecto Shopify, MercadoLibre, hojas de cálculo y APIs para eliminar el trabajo manual repetitivo.</p>
+          <span class="service__tag mono">Apps Script · APIs REST</span>
+        </article>
+        <article class="service" data-fill="orange" data-reveal>
+          <span class="service__n mono">S/05</span>
+          <h3>Agentes de IA</h3>
+          <p>Asistentes que atienden, cotizan, agendan y registran ventas conectados a tus herramientas.</p>
+          <span class="service__tag mono">LLMs · Flujos · WhatsApp</span>
+        </article>
+        <article class="service" data-fill="pink" data-reveal>
+          <span class="service__n mono">S/06</span>
+          <h3>Datos y tableros</h3>
+          <p>Reportes y dashboards para decidir con números: ventas, inventario y operación.</p>
+          <span class="service__tag mono">Python · SQL · Power BI</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS (scroll horizontal) ============ -->
+    <section class="work" id="proyectos" data-theme="dark">
+      <div class="work__sticky">
+        <div class="work__head">
+          <p class="eyebrow">03 · Trabajos seleccionados</p>
+          <h2 class="h2">Proyectos <em class="serif">en vivo</em></h2>
+          <div class="work__progress" aria-hidden="true"><span></span></div>
+        </div>
+        <div class="work__track">
+          <!-- Las tarjetas se generan desde js/projects.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AGENTES DE IA ============ -->
+    <section class="agents" id="agentes" data-theme="purple">
+      <div class="agents__copy">
+        <p class="eyebrow">04 · Nuevo servicio</p>
+        <h2 class="h2" data-reveal>Un empleado que <em class="serif">nunca duerme.</em></h2>
+        <p class="agents__lead" data-reveal>
+          Implemento agentes de IA que leen los mensajes de tus clientes, entienden lo que necesitan,
+          consultan tu inventario o agenda, responden en segundos y te pasan la conversación
+          cuando hace falta una persona. Todo conectado a las herramientas que ya usas.
+        </p>
+        <ul class="agents__list" data-reveal>
+          <li><span class="mono">01</span> Atención 24/7 por WhatsApp, web o Instagram</li>
+          <li><span class="mono">02</span> Cotizaciones y pedidos sin intervención manual</li>
+          <li><span class="mono">03</span> Registro automático en tu CRM, hoja de cálculo o base de datos</li>
+          <li><span class="mono">04</span> Escalamiento a un humano con todo el contexto</li>
+        </ul>
+        <a href="#contacto" class="btn btn--light" data-magnetic><span>Quiero mi agente</span></a>
+      </div>
+
+      <div class="agents__demo">
+        <div class="flow" aria-label="Ejemplo de flujo de un agente de IA">
+          <div class="flow__label mono"><span class="pulse pulse--light"></span> Ejemplo de flujo en vivo</div>
+          <svg class="flow__svg" viewBox="0 0 520 560" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <defs>
+              <linearGradient id="gWire" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ff5a1f"/><stop offset="1" stop-color="#ff4fa3"/>
+              </linearGradient>
+            </defs>
+            <path class="wire" id="w1" d="M260,78 L260,180"/>
+            <path class="wire" id="w2" d="M260,250 C260,300 90,290 90,350"/>
+            <path class="wire" id="w3" d="M260,250 L260,350"/>
+            <path class="wire" id="w4" d="M260,250 C260,300 430,290 430,350"/>
+            <path class="wire" id="w5" d="M90,400 C90,450 260,440 260,480"/>
+            <path class="wire" id="w6" d="M260,400 L260,480"/>
+            <path class="wire" id="w7" d="M430,400 C430,450 260,440 260,480"/>
+          </svg>
+          <div class="node node--in" style="--x:50%;--y:8%"><span class="mono">Entrada</span>Mensaje de cliente</div>
+          <div class="node node--core" style="--x:50%;--y:38%"><span class="mono">Agente IA</span>Entiende y decide<i class="core-ring"></i></div>
+          <div class="node node--tool" style="--x:17.3%;--y:67%"><span class="mono">Herramienta</span>Inventario</div>
+          <div class="node node--tool" style="--x:50%;--y:67%"><span class="mono">Herramienta</span>Agenda</div>
+          <div class="node node--tool" style="--x:82.7%;--y:67%"><span class="mono">Herramienta</span>CRM</div>
+          <div class="node node--out" style="--x:50%;--y:91%"><span class="mono">Salida</span>Respuesta + venta registrada</div>
+        </div>
+
+        <div class="chat" aria-live="off">
+          <div class="chat__head"><span class="chat__avatar"></span><div><strong>Asistente de tu negocio</strong><span class="mono">en línea</span></div></div>
+          <div class="chat__body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRAYECTORIA ============ -->
+    <section class="journey" id="trayectoria" data-theme="light">
+      <div class="section-head">
+        <p class="eyebrow">05 · Por qué confiar en mí</p>
+        <h2 class="h2" data-reveal>Trayectoria <em class="serif">real</em></h2>
+      </div>
+
+      <div class="stats">
+        <div class="stat" data-reveal><b data-count="6">0</b><span>proyectos en este portafolio</span></div>
+        <div class="stat" data-reveal><b data-count="4">0</b><span>canales de venta sincronizados para un cliente</span></div>
+        <div class="stat" data-reveal><b data-count="3">0</b><span>reconocimientos en concursos de innovación 2025</span></div>
+        <div class="stat" data-reveal><b data-count="2">0</b><span>idiomas: español nativo e inglés B1</span></div>
+      </div>
+
+      <div class="timeline">
+        <svg class="timeline__line" viewBox="0 0 4 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2,0 L2,100" pathLength="100"/></svg>
+        <article class="tl" data-reveal>
+          <span class="tl__date mono">2025 — hoy</span>
+          <h3>Desarrollador freelance <em class="serif">· automatización e e-commerce</em></h3>
+          <p>Reconstruí desde cero la sincronización de inventario de un vendedor de MercadoLibre Colombia: tres scripts en Google Apps Script que mantienen el stock alineado entre Shopify, Google Sheets, PrestaShop y MercadoLibre, con manejo de límites de API y regla de stock de reserva. Resultado: cero desincronizaciones y mucho menos trabajo manual.</p>
+        </article>
+        <article class="tl" data-reveal>
+          <span class="tl__date mono">2026 — hoy</span>
+          <h3>Desarrollador principal y líder de producto <em class="serif">· Styles</em></h3>
+          <p>Lidero una app móvil de inspiración en moda construida con React Native, Expo, TypeScript y Supabase: autenticación, perfiles, marcas y publicación de contenido. Definí el modelo de negocio y la documentación técnica completa. MVP en pruebas con usuarios.</p>
+        </article>
+        <article class="tl" data-reveal>
+          <span class="tl__date mono">Abr — Jul 2026</span>
+          <h3>Desarrollador frontend <em class="serif">· Health &amp; Safety, SaaS SG-SST</em></h3>
+          <p>Único responsable de frontend en un equipo de tres. Construí toda la interfaz: autenticación, dashboards, formularios normativos y resultados, traduciendo requisitos legales densos en flujos fáciles para personal no técnico.</p>
+        </article>
+        <article class="tl" data-reveal>
+          <span class="tl__date mono">2022 — 2026</span>
+          <h3>Chef privado de sushi <em class="serif">· Sushi en Casa</em></h3>
+          <p>Eventos en casa, empresariales e infantiles. De aquí viene mi disciplina operativa, el trato con clientes bajo presión y el conocimiento de negocio que hoy aplico al construir su plataforma de pedidos.</p>
+        </article>
+      </div>
+
+      <div class="awards">
+        <div class="award award--win" data-reveal>
+          <span class="mono">Ganador</span>
+          <h4>Ideatón 2025</h4>
+          <p>AgustConnect, plataforma para conectar la comunidad universitaria. Universidad Uniagustiniana.</p>
+        </div>
+        <div class="award" data-reveal>
+          <span class="mono">Finalista</span>
+          <h4>Elevator Pitch 2025</h4>
+          <p>Styles en fase conceptual: validación de mercado, wireframes y mockups.</p>
+        </div>
+        <div class="award" data-reveal>
+          <span class="mono">Finalista</span>
+          <h4>Elevator Pitch 2025</h4>
+          <p>AgroVision, innovación para el sector agro, ante jurado especializado.</p>
+        </div>
+      </div>
+
+      <div class="skills">
+        <div class="skills__col" data-reveal>
+          <h4 class="mono">Frontend</h4>
+          <p>JavaScript, TypeScript, React, React Native, Expo, HTML5, CSS3, Tailwind</p>
+        </div>
+        <div class="skills__col" data-reveal>
+          <h4 class="mono">Backend y datos</h4>
+          <p>Supabase, PostgreSQL, SQL, Google Apps Script, APIs REST</p>
+        </div>
+        <div class="skills__col" data-reveal>
+          <h4 class="mono">Análisis y BI</h4>
+          <p>Python, R, Power BI, Excel y Google Sheets</p>
+        </div>
+        <div class="skills__col" data-reveal>
+          <h4 class="mono">Producto</h4>
+          <p>Requisitos funcionales, documentación técnica, wireframes, UX, Figma, validación de mercado</p>
+        </div>
+        <div class="skills__col" data-reveal>
+          <h4 class="mono">Formación</h4>
+          <p>Tecnólogo en Desarrollo de Software, Uniagustiniana (grado nov. 2026). Diplomado en Ciencia de Datos, Universidad EAN.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESO ============ -->
+    <section class="process" data-theme="orange">
+      <div class="section-head">
+        <p class="eyebrow">06 · Cómo trabajamos</p>
+        <h2 class="h2" data-reveal>Cuatro pasos, <em class="serif">cero sorpresas</em></h2>
+      </div>
+      <ol class="process__steps">
+        <li data-reveal><span class="process__n">01</span><h3>Diagnóstico</h3><p>Entiendo tu negocio, tus clientes y lo que hoy te quita tiempo o ventas.</p></li>
+        <li data-reveal><span class="process__n">02</span><h3>Diseño</h3><p>Propuesta visual y de flujo antes de escribir una línea de código.</p></li>
+        <li data-reveal><span class="process__n">03</span><h3>Desarrollo</h3><p>Avances visibles cada semana, con tu retroalimentación en el camino.</p></li>
+        <li data-reveal><span class="process__n">04</span><h3>Lanzamiento</h3><p>Publicación, documentación y acompañamiento para que funcione sin mí.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="contact" id="contacto" data-theme="dark">
+      <p class="eyebrow">07 · Contacto</p>
+      <h2 class="contact__title">
+        <span class="split">¿Tienes</span>
+        <span class="split">una <em class="serif">idea?</em></span>
+        <span class="split contact__outline">Hablemos.</span>
+      </h2>
+      <div class="contact__grid">
+        <a class="contact__link" href="mailto:ortizptomas@gmail.com" data-magnetic data-cursor="Escribir">
+          <span class="mono">Correo</span>ortizptomas@gmail.com
+        </a>
+        <a class="contact__link" href="https://wa.me/573104889023" target="_blank" rel="noopener" data-magnetic data-cursor="Abrir">
+          <span class="mono">WhatsApp</span>+57 310 488 9023
+        </a>
+        <a class="contact__link" href="https://www.linkedin.com/in/tomas-ortiz-pinilla" target="_blank" rel="noopener" data-magnetic data-cursor="Abrir">
+          <span class="mono">LinkedIn</span>tomas-ortiz-pinilla
+        </a>
+        <a class="contact__link" href="https://github.com/Tomashvii" target="_blank" rel="noopener" data-magnetic data-cursor="Abrir">
+          <span class="mono">GitHub</span>Tomashvii
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="mono">Tomás Ortiz Pinilla · Bogotá, Colombia</span>
+    <span class="mono footer__year"></span>
+    <a href="#inicio" class="mono">Volver arriba</a>
+  </footer>
+
+  <!-- Detalle de proyecto (para proyectos sin demo pública) -->
+  <dialog class="case" aria-labelledby="caseTitle">
+    <button class="case__close" aria-label="Cerrar">Cerrar</button>
+    <div class="case__art"></div>
+    <div class="case__body">
+      <span class="case__kind mono"></span>
+      <h3 id="caseTitle" class="case__title"></h3>
+      <p class="case__desc"></p>
+      <ul class="case__features"></ul>
+      <div class="case__stack"></div>
+      <p class="case__note mono"></p>
+      <a href="#contacto" class="btn btn--solid case__cta"><span>Pedir una demo</span></a>
+    </div>
+  </dialog>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
