@@ -161,7 +161,7 @@
   const railPts = $$(".rail__pt", rail);
   const railCount = $(".rail__count", rail);
   const railLabel = $(".rail__label", rail);
-  let railNow = -1;
+  let railNow = -1, railTimer;
   function updateRail(y, vh) {
     const probe = y + vh * 0.45;
     let idx = 0;
@@ -180,6 +180,10 @@
       railCount.textContent = `${String(idx + 1).padStart(2, "0")} / ${String(stops.length).padStart(2, "0")}`;
       railLabel.innerHTML = next ? `Sigue: ${next.label} <em>&darr;</em>` : "";
       rail.classList.toggle("is-end", !next);
+      // el nombre de la sección aparece una vez y luego se oculta
+      rail.classList.add("is-flash");
+      clearTimeout(railTimer);
+      railTimer = setTimeout(() => rail.classList.remove("is-flash"), 1800);
     }
   }
 

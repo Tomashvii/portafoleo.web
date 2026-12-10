@@ -115,7 +115,7 @@ section { position: relative; padding: clamp(5rem, 12vw, 10rem) var(--pad); }
   color: var(--rail-fg); background: var(--bg); padding: .25rem .55rem; border-radius: 999px; border: 1px solid var(--rail-dim);
   opacity: 0; transition: opacity .3s, transform .4s var(--ease);
 }
-.rail__pt:hover span, .rail__pt:focus-visible span, .rail__pt.is-now span { opacity: 1; transform: translate(0, -50%); }
+.rail__pt:hover span, .rail__pt:focus-visible span, .rail.is-flash .rail__pt.is-now span { opacity: 1; transform: translate(0, -50%); }
 .rail__next {
   position: absolute; right: 0; top: calc(100% + 14px); white-space: nowrap; text-align: right;
   font-family: var(--f-mono); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--rail-fg);
@@ -130,7 +130,7 @@ section { position: relative; padding: clamp(5rem, 12vw, 10rem) var(--pad); }
   .rail__pt { width: 16px; height: 16px; }
   .rail__pt i { width: 8px; height: 8px; border-width: 1.5px; }
   .rail__pt span { display: none; font-size: .56rem; right: 22px; }
-  .rail__pt.is-now span { display: block; }
+  .rail.is-flash .rail__pt.is-now span { display: block; }
   .rail__next { display: none; }
   section { padding-right: calc(var(--pad) + 14px); }
   .work__track { padding-right: calc(var(--pad) + 14px); }
