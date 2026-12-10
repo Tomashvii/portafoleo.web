@@ -20,7 +20,7 @@
   <!-- Capa de grano y cursor -->
   <div class="grain" aria-hidden="true"></div>
   <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
-  <div class="scroll-meter" aria-hidden="true"><span></span></div>
+  <nav class="rail" aria-label="Avance por secciones"></nav>
 
   <!-- Navegación -->
   <header class="nav" data-theme="dark">
@@ -82,15 +82,15 @@
       <!-- Collage de fotos personales: reemplaza los archivos en assets/fotos/ -->
       <div class="hero__collage" aria-label="Fotos de Tomás">
         <figure class="photo photo--a" data-parallax="0.12">
-          <img src="assets/fotos/foto-1.jpg" alt="Tomás Ortiz, retrato" loading="eager" onerror="this.closest('.photo').classList.add('is-empty')">
+          <img src="assets/fotos/foto-1.jpg" alt="Tomás Ortiz frente a un muro de piedra" loading="eager" onerror="this.closest('.photo').classList.add('is-empty')">
           <figcaption class="photo__ph"><span class="photo__initials">T.O.</span><span class="photo__hint">foto-1.jpg</span></figcaption>
         </figure>
         <figure class="photo photo--b" data-parallax="-0.08">
-          <img src="assets/fotos/foto-2.jpg" alt="Tomás Ortiz trabajando" loading="eager" onerror="this.closest('.photo').classList.add('is-empty')">
+          <img src="assets/fotos/foto-2.jpg" alt="Tomás Ortiz presentando Styles en un auditorio" loading="eager" onerror="this.closest('.photo').classList.add('is-empty')">
           <figcaption class="photo__ph"><span class="photo__initials">02</span><span class="photo__hint">foto-2.jpg</span></figcaption>
         </figure>
         <figure class="photo photo--c" data-parallax="0.2">
-          <img src="assets/fotos/foto-3.jpg" alt="Tomás Ortiz, detalle" loading="eager" onerror="this.closest('.photo').classList.add('is-empty')">
+          <img src="assets/fotos/foto-3.jpg" alt="Tomás Ortiz frente a un mural de grafiti en Bogotá" loading="eager" onerror="this.closest('.photo').classList.add('is-empty')">
           <figcaption class="photo__ph"><span class="photo__initials">03</span><span class="photo__hint">foto-3.jpg</span></figcaption>
         </figure>
 
@@ -136,7 +136,7 @@
     </section>
 
     <!-- ============ SERVICIOS ============ -->
-    <section class="services" data-theme="light">
+    <section class="services" id="servicios" data-theme="light">
       <div class="section-head">
         <p class="eyebrow">02 · Qué puedo hacer por ti</p>
         <h2 class="h2" data-reveal>Servicios <em class="serif">a la medida</em></h2>
@@ -327,7 +327,7 @@
     </section>
 
     <!-- ============ PROCESO ============ -->
-    <section class="process" data-theme="orange">
+    <section class="process" id="proceso" data-theme="orange">
       <div class="section-head">
         <p class="eyebrow">06 · Cómo trabajamos</p>
         <h2 class="h2" data-reveal>Cuatro pasos, <em class="serif">cero sorpresas</em></h2>

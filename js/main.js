@@ -148,6 +148,41 @@
     .map((w) => `<span class="w${highlight.includes(w) ? " hl" : ""}">${w}</span>`).join(" ");
   const words = $$(".w", mText);
 
+  /* ---------- Barra lateral de avance ---------- */
+  const rail = $(".rail");
+  const stops = [
+    ["inicio", "Inicio"], ["propuesta", "Propuesta"], ["servicios", "Servicios"], ["proyectos", "Proyectos"],
+    ["agentes", "Agentes IA"], ["trayectoria", "Trayectoria"], ["proceso", "Proceso"], ["contacto", "Contacto"],
+  ].map(([id, label]) => ({ id, label, el: document.getElementById(id) })).filter((s) => s.el);
+  rail.innerHTML = '<span class="rail__track"></span><span class="rail__fill"></span>' +
+    stops.map((s, i) => `<a class="rail__pt" href="#${s.id}" aria-label="${s.label}"><i></i><span>${String(i + 1).padStart(2, "0")} · ${s.label}</span></a>`).join("") +
+    '<div class="rail__next"><b class="rail__count"></b><span class="rail__label"></span></div>';
+  const railFill = $(".rail__fill", rail);
+  const railPts = $$(".rail__pt", rail);
+  const railCount = $(".rail__count", rail);
+  const railLabel = $(".rail__label", rail);
+  let railNow = -1;
+  function updateRail(y, vh) {
+    const probe = y + vh * 0.45;
+    let idx = 0;
+    stops.forEach((s, i) => { if (s.el.offsetTop <= probe) idx = i; });
+    const atEnd = y + vh >= document.documentElement.scrollHeight - 4;
+    if (atEnd) idx = stops.length - 1;
+    const cur = stops[idx].el, next = stops[idx + 1];
+    const segEnd = next ? next.el.offsetTop : document.documentElement.scrollHeight;
+    const frac = clamp((probe - cur.offsetTop) / Math.max(1, segEnd - cur.offsetTop), 0, 1);
+    const p = atEnd ? 1 : clamp((idx + frac) / (stops.length - 1), 0, 1);
+    railFill.style.transform = `scaleY(${p})`;
+    if (idx !== railNow) {
+      railNow = idx;
+      railPts.forEach((pt, i) => { pt.classList.toggle("is-done", i < idx); pt.classList.toggle("is-now", i === idx); });
+      rail.dataset.theme = cur.dataset.theme || "dark";
+      railCount.textContent = `${String(idx + 1).padStart(2, "0")} / ${String(stops.length).padStart(2, "0")}`;
+      railLabel.innerHTML = next ? `Sigue: ${next.label} <em>&darr;</em>` : "";
+      rail.classList.toggle("is-end", !next);
+    }
+  }
+
   /* ---------- Bucle de scroll ---------- */
   const heroLines = $$(".hero__line");
   const photos = $$("[data-parallax]");
@@ -158,7 +193,6 @@
   const workProgress = $(".work__progress span");
   const tlLine = $(".timeline__line path");
   const timeline = $(".timeline");
-  const meter = $(".scroll-meter span");
 
   // duplicar contenido de las bandas para un loop continuo
   bandTracks.forEach((t) => { t.innerHTML += t.innerHTML + t.innerHTML; });
@@ -188,7 +222,7 @@
 
     // progreso total
     const docH = document.documentElement.scrollHeight - vh;
-    meter.style.transform = `scaleY(${clamp(y / docH, 0, 1)})`;
+    updateRail(y, vh);
 
     if (!reduced) {
       // hero: las líneas del nombre se separan y las fotos flotan
