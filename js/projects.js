@@ -47,7 +47,7 @@ window.PROJECTS = [
     name: "Sushi en Casa GO",
     kind: "Plataforma de pedidos · PWA",
     year: "2026",
-    live: null,
+    live: "https://tomashvii.github.io/SushiencasaGO/",
     color: "pink",
     art: "route",
     desc: "Plataforma de domicilios para Sushi en Casa: menú para el cliente, tablet de cocina con comandas en tiempo real y panel de administrador. El domicilio se calcula solo según distancia y hora pico.",
